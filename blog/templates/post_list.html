@@ -1,0 +1,11 @@
+<h1>Список постов</h1>
+<ul>
+
+    {% for post in post_list %}
+    <li>Опубликован: <p style="text-color: green;">{{ post.created_at}}</p>
+        </BR>Название поста: <b>{{ post.title }}</b>
+        </BR><p style="font-style: italic;">{{ post.content }}</p>
+    </li>
+    {% endfor %}
+</ul>
+
